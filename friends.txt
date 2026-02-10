@@ -1,0 +1,12 @@
+guru
+vivek
+kethan
+guru
+vivek
+kethan
+80
+70
+80
+guru 80
+vivek 70
+kethan85
